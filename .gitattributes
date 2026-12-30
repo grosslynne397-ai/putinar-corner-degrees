@@ -1,0 +1,3 @@
+# Preserve exact source bytes for the supplied audit digests.
+* -text
+*.pdf binary

@@ -1,0 +1,1015 @@
+{
+  "toolchain": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib_manifest_pin": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "vendor_manifest": "03738de98126c6c7699c3c6655b0e109cff356f0d16673648b58c2ef789c554a",
+  "vendor_count": 42,
+  "vendor_mode": "audited incremental build",
+  "modules": {
+    "Base": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "Base.olean",
+        "Base.lean"
+      ],
+      "seconds": 7.36,
+      "exit": 0,
+      "sha256": "8f29f53540f06e11b755dedf16bd79a0d83eb9c0f80375ab9e6e830984978b98"
+    },
+    "Cutoff": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "Cutoff.olean",
+        "Cutoff.lean"
+      ],
+      "seconds": 10.11,
+      "exit": 0,
+      "sha256": "d60c02e5ce3bca40dc3afcdc2523cc154b7a1eb77c7bf4062819ddca9fe788fa"
+    },
+    "Extrapolate": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "Extrapolate.olean",
+        "Extrapolate.lean"
+      ],
+      "seconds": 10.31,
+      "exit": 0,
+      "sha256": "09b896d9e5d4f3e55f57fda7c8c30ac2b4339eacfa3bc59f795c33eba82fe960"
+    },
+    "HDBase": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "HDBase.olean",
+        "HDBase.lean"
+      ],
+      "seconds": 6.98,
+      "exit": 0,
+      "sha256": "49ee064c27b766672306972c2ebcc9417936bbdc54bfad3e53d94ac8da9c52a9"
+    },
+    "JetData": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "JetData.olean",
+        "JetData.lean"
+      ],
+      "seconds": 6.89,
+      "exit": 0,
+      "sha256": "98588b8797cd893e6015a15d709e1b954d51f5fb9180e181d66e0b4118c74b49"
+    },
+    "CubeRateCore": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "CubeRateCore.olean",
+        "CubeRateCore.lean"
+      ],
+      "seconds": 6.99,
+      "exit": 0,
+      "sha256": "3607e54d36d29c0d7a6dc92ac45e08219ad36a0912303aab3511e310055eaf02"
+    },
+    "JetBounds": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "JetBounds.olean",
+        "JetBounds.lean"
+      ],
+      "seconds": 11.8,
+      "exit": 0,
+      "sha256": "4eb407ee5aa28071f1ee3f7e8d9ffa5aa8d56d7ffe69850c0fd404f7bb774849"
+    },
+    "HDCone": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "HDCone.olean",
+        "HDCone.lean"
+      ],
+      "seconds": 9.44,
+      "exit": 0,
+      "sha256": "2d3e78f64bdc8837782bb90960f270521859cd078a53778a8e75f6a7d92fe128"
+    },
+    "CubeBridgeRecipe": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "CubeBridgeRecipe.olean",
+        "CubeBridgeRecipe.lean"
+      ],
+      "seconds": 8.05,
+      "exit": 0,
+      "sha256": "b3fb99dcbec9fdd3f6bae236619b4f52af0fb166ce62bac1a5c2f30dc1bf1340"
+    },
+    "HDLocal": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "HDLocal.olean",
+        "HDLocal.lean"
+      ],
+      "seconds": 8.12,
+      "exit": 0,
+      "sha256": "a587af55d40411650240761df76a9ec2ac9b3cf4223b8ba0113f3b80bda565d2"
+    },
+    "HDTools": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "HDTools.olean",
+        "HDTools.lean"
+      ],
+      "seconds": 8.16,
+      "exit": 0,
+      "sha256": "df3175c26f3197cf70eedac89bd0eb7cb9d43466e776130837511740f3dd5519"
+    },
+    "CubeSource": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "CubeSource.olean",
+        "CubeSource.lean"
+      ],
+      "seconds": 10.56,
+      "exit": 0,
+      "sha256": "3aff95dbf12a73f0a470798589379c3d41ca6131e989de5faebd2427c8df6197"
+    },
+    "HDAffine": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "HDAffine.olean",
+        "HDAffine.lean"
+      ],
+      "seconds": 9.88,
+      "exit": 0,
+      "sha256": "e9650404149df95eac327ba45ae175dc0f696103b52e21065bd046d6e0d4ff8c"
+    },
+    "CubeBridge": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "CubeBridge.olean",
+        "CubeBridge.lean"
+      ],
+      "seconds": 9.39,
+      "exit": 0,
+      "sha256": "4e1863a8fa25abf7d191e21fa37409b6695519e42e6c2c50d7feed55c2a99fb7"
+    },
+    "HDArch": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "HDArch.olean",
+        "HDArch.lean"
+      ],
+      "seconds": 8.73,
+      "exit": 0,
+      "sha256": "ba3ee39e1c7ca7a5b056b7108d7399476cdcad90c6cc23265c20a515b680e37f"
+    },
+    "HDImage": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "HDImage.olean",
+        "HDImage.lean"
+      ],
+      "seconds": 10.58,
+      "exit": 0,
+      "sha256": "369f94704f8d97b5783a77f3b5b4ef336724dd66ac6506d6b936862aca67f157"
+    },
+    "HDPositive": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "HDPositive.olean",
+        "HDPositive.lean"
+      ],
+      "seconds": 10.47,
+      "exit": 0,
+      "sha256": "fb5a2b18f61e3b66c425c93bec1f399d355c5bcbabea01d5e32e529c26d7e2e9"
+    },
+    "HDRep": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "HDRep.olean",
+        "HDRep.lean"
+      ],
+      "seconds": 8.53,
+      "exit": 0,
+      "sha256": "8635c896a48fec288114dbfb73c1ff60e572b88103df5b76e81e4a4ef576ba84"
+    },
+    "HDSimplex": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "HDSimplex.olean",
+        "HDSimplex.lean"
+      ],
+      "seconds": 10.0,
+      "exit": 0,
+      "sha256": "447bb7074fc64ae24e88472ee959c7c6e1a83019363f13985350fec27cbd9b41"
+    },
+    "Horn": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "Horn.olean",
+        "Horn.lean"
+      ],
+      "seconds": 10.0,
+      "exit": 0,
+      "sha256": "3c7301572daaa23274befd694f4d1c31b78161f5cf559f786c6af5cd6ae560bc"
+    },
+    "HDGrouped": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "HDGrouped.olean",
+        "HDGrouped.lean"
+      ],
+      "seconds": 8.55,
+      "exit": 0,
+      "sha256": "feae598159007fb8552acca19e048dd95f6de58435e9b9998386ac385f17876e"
+    },
+    "JetCost": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "JetCost.olean",
+        "JetCost.lean"
+      ],
+      "seconds": 9.7,
+      "exit": 0,
+      "sha256": "7228f432a8c4a81bf0c96cbc908c79d4329b050ea3b103364e7c13b43405f65c"
+    },
+    "Lift": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "Lift.olean",
+        "Lift.lean"
+      ],
+      "seconds": 8.36,
+      "exit": 0,
+      "sha256": "f0738d85f85f0af69ede206ae95f88bfe8993e33ba2b68e1c60641a175302a7e"
+    },
+    "Obstruction": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "Obstruction.olean",
+        "Obstruction.lean"
+      ],
+      "seconds": 11.53,
+      "exit": 0,
+      "sha256": "b7a791bf87aa6cfcdfaec158a3172475853f548e246725b3c995c0881172feef"
+    },
+    "HDTransfer": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "HDTransfer.olean",
+        "HDTransfer.lean"
+      ],
+      "seconds": 9.55,
+      "exit": 0,
+      "sha256": "0ed4be7aa445b5a2ba30d28dcda49bd75aa7a9d56066d06ea03e7acc62cd40b2"
+    },
+    "JetRay": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "JetRay.olean",
+        "JetRay.lean"
+      ],
+      "seconds": 12.06,
+      "exit": 0,
+      "sha256": "7fddae91075a2d460342bcf707035a72d71d6c7d831de0c9902b1acf8c645f6a"
+    },
+    "Rays": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "Rays.olean",
+        "Rays.lean"
+      ],
+      "seconds": 8.11,
+      "exit": 0,
+      "sha256": "3ee7aafa49959796bcce6459ca1a8e02afd18a5132dc74f6db0f08bf1d48c846"
+    },
+    "HDGeneralTransfer": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "HDGeneralTransfer.olean",
+        "HDGeneralTransfer.lean"
+      ],
+      "seconds": 8.8,
+      "exit": 0,
+      "sha256": "9a7784dd560bad62b006e379c4ca75beca9fe4cb3a3058e0767138d2ccef7f44"
+    },
+    "HDGap": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "HDGap.olean",
+        "HDGap.lean"
+      ],
+      "seconds": 9.76,
+      "exit": 0,
+      "sha256": "39124fccb23822de95dfbcaf000b87b6a7b21b07b03240b4c3697ac0803b9df5"
+    },
+    "HDUpper": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "HDUpper.olean",
+        "HDUpper.lean"
+      ],
+      "seconds": 9.83,
+      "exit": 0,
+      "sha256": "173ef612ee64e9084a512acd771778ac85f1d7182c1201385deb5f1b20e19fd0"
+    },
+    "Sandwich": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "Sandwich.olean",
+        "Sandwich.lean"
+      ],
+      "seconds": 11.25,
+      "exit": 0,
+      "sha256": "f700d852986f11eef011e48044c79d58df6c5a19e78d16c8a7812265d250eda6"
+    },
+    "HDObstruction": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "HDObstruction.olean",
+        "HDObstruction.lean"
+      ],
+      "seconds": 10.69,
+      "exit": 0,
+      "sha256": "062519cfdef306fc51b65cf1eef3a70c265f5f2e6aa91268b29f3c2845853de9"
+    },
+    "HDOutside": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "HDOutside.olean",
+        "HDOutside.lean"
+      ],
+      "seconds": 9.36,
+      "exit": 0,
+      "sha256": "6f07966e171f98a7e346c78a2c53171ca696b9b755cd68c1167ac0f64163db6d"
+    },
+    "Standard": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "Standard.olean",
+        "Standard.lean"
+      ],
+      "seconds": 8.5,
+      "exit": 0,
+      "sha256": "763c29d2a6aa3f54cfff6dc919ba3453e4f57d509595270d0485cc5f2044b3b5"
+    },
+    "Upper": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "Upper.olean",
+        "Upper.lean"
+      ],
+      "seconds": 9.12,
+      "exit": 0,
+      "sha256": "dcab315a8141b528136d4a25ae1444e9bf10feff80a6a74d0a1217e88b7eeecf"
+    },
+    "HDResult": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "HDResult.olean",
+        "HDResult.lean"
+      ],
+      "seconds": 11.38,
+      "exit": 0,
+      "sha256": "53569109c99b460b5b5dd2c2072b84114b01050e29ab5b888fa84850b50c4e54"
+    },
+    "Rates": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "Rates.olean",
+        "Rates.lean"
+      ],
+      "seconds": 8.12,
+      "exit": 0,
+      "sha256": "dc65ac792d398f97f0cb16d87f6c7bc7993719c966d340fb3f129b82a69a591c"
+    },
+    "Grouped": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "Grouped.olean",
+        "Grouped.lean"
+      ],
+      "seconds": 9.41,
+      "exit": 0,
+      "sha256": "a71b90e4bfd359deecdea810b74160dfe8127eb945be980b8c82319b6e53bbae"
+    },
+    "HDDichotomy": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "HDDichotomy.olean",
+        "HDDichotomy.lean"
+      ],
+      "seconds": 12.26,
+      "exit": 0,
+      "sha256": "ddb56c1e71ffbbbeba8188c1134c1860e33407e369405951a224e97ac52a2ec4"
+    },
+    "HDExample": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "HDExample.olean",
+        "HDExample.lean"
+      ],
+      "seconds": 10.86,
+      "exit": 0,
+      "sha256": "847e60f0aebde97ca0b35356273cecec7508a33853ba940b34af66cb4583f07b"
+    },
+    "HDHigher": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "HDHigher.olean",
+        "HDHigher.lean"
+      ],
+      "seconds": 11.86,
+      "exit": 0,
+      "sha256": "69eb1279c745968539f74f2fa723130a45a04d7b2bf22b900ccae4827859b5d3"
+    },
+    "HDProducts": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "HDProducts.olean",
+        "HDProducts.lean"
+      ],
+      "seconds": 11.25,
+      "exit": 0,
+      "sha256": "3599a5511bd277d289c3867ea3fa310e98d25cb78a09cd9b5be5ed8e93d91d0c"
+    },
+    "Main": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "Main.olean",
+        "Main.lean"
+      ],
+      "seconds": 10.91,
+      "exit": 0,
+      "sha256": "2f090bb02dbef270b30c8eb267386a079635f5d647697f6c246be84eb3a06ef3"
+    },
+    "HDMain": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "HDMain.olean",
+        "HDMain.lean"
+      ],
+      "seconds": 11.52,
+      "exit": 0,
+      "sha256": "4e3ea1a6a731b0565159dbb53f9a59e3986bbbc982977d0322132062c7ea4295"
+    },
+    "HDPolynomial": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "HDPolynomial.olean",
+        "HDPolynomial.lean"
+      ],
+      "seconds": 12.7,
+      "exit": 0,
+      "sha256": "674a741d6702d785950c4a69aef92ba5bd1e24137c6a03bcb45f04bb3000c1d3"
+    },
+    "HDApplications": {
+      "command": [
+        "lean",
+        "-j1",
+        "-DElab.async=false",
+        "-DautoImplicit=false",
+        "-o",
+        "HDApplications.olean",
+        "HDApplications.lean"
+      ],
+      "seconds": 10.34,
+      "exit": 0,
+      "sha256": "4bea05f0bf29185575259573e11ff7d076651cb983ba47890368978bf0771dab"
+    }
+  },
+  "axioms": {
+    "P13.Cutoff.F_deg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P13.Cutoff.F_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P13.Cutoff.tail_deg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P13.Cutoff.tail_cert": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P13.Cutoff.tail_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.cubeRateOfQuartic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.cubeRate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.Cube.term_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.Cube.comp_deg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.Cube.substCert": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.cubeSubst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.bounded_of_ball": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.bounded_iff_ball": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.inside": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.BoxMap.intoSimplex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.simplexPull": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.horn_symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.horn_eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.horn_cop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.horn_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.horn_out": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.grouped_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.degEval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P13.Jet.Data.estimate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.mem_ideal_sq_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.transferAll": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.idealTransfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.idealTransferRate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.jetGap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.upperPair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.jetMatrix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.Obstruct.finiteWitness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.generalObstruction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.outside": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P13.standard_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P13.upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.fixed_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.fixed_uniform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.sharp_of_cube": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.SharpRate.order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P13.upper_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P13.grouped_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.dichotomy_of_cube": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.phase": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.simplex_corner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.horn_no_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.horn_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.higher_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.higher_of_cube": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.Chart.cubic_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.cubic_of_cube": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.products_corner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P13.problem13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P13.extrap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P13.obstruction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P13.fence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P13.necessary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P13.zero_not_representable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P13.sharp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P13.sharp_kappa": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OptimalConvergenceRates.QuarticConvergence.putinarExplicitRate_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.cornerDichotomy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.higherOrder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.relaxationWindow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.hornRate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.hornCubic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.Simplex.squareIdeal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.Simplex.throughTwo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.polynomial_of_cube": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.productDichotomy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HD.simplexPolynomial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

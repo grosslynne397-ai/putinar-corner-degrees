@@ -1,0 +1,219 @@
+{
+  "note": "Local incremental compilation from bundled Lean 4.33.1 ports. Object hashes are from Windows and are not required to match on replay. The endpoint check imports the complete proof.",
+  "modules": {
+    "OptimalConvergenceRates.BasicNotions.Defs": {
+      "source_sha256": "acd179fac3fa3d75d6d5558c019b6f7a35e3126410dbfdb6f00a325f92eb549e",
+      "olean_sha256": "f319de21392106d9c59b7c2bf2a4d1bf95ac4cbdcc9cad1900b94d7cb7b7308d",
+      "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "comment": "Recompiled with modification notice. The resulting olean hash remained unchanged."
+    },
+    "OptimalConvergenceRates.BasicNotions.SOSVector": {
+      "source_sha256": "8c9fa36aa94e561d7fe30e1f765b57e85266e61e87c83a494158f91ff8f3cdee",
+      "olean_sha256": "821ea362bad69f8f6409df247927aef9f6ca356ab6897b91fd9c57cb21b218b0",
+      "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "OptimalConvergenceRates.BasicNotions.SOS": {
+      "source_sha256": "2f8341f9d4818ee1c8997184525506c21681391c8c288289792e1d958354ed62",
+      "olean_sha256": "2de2cd49a41726e036b91abc9410a6dc244f91ce2a9d30a205f1bfee0d35d337",
+      "compiler_output_sha256": "74f26642399b454479d1f77c14579f7ff92573504790f5e3ba3ad19da8dc8ee1"
+    },
+    "BGHPort.G04": {
+      "source_sha256": "ad84f5eaa20847e04d22867ef571cd865d38cdb4cb58dd658678e19d23c3c3cb",
+      "olean_sha256": "55bef2e46d1ca48aa23c57be0ce69888229dd4d61603fb7804e479e63537fc61",
+      "compiler_output_sha256": "23f25e5e2083a671a01e0054fa9af3cba4d9a0141fc38b033e38948b9f91752e"
+    },
+    "BGHPort.G11": {
+      "source_sha256": "265a4a413f53c316ef68c75f67cdf4a4483fa4c48ca0fd498887a522b375de21",
+      "olean_sha256": "b3db5bacec2c489e64a149f63fd9b722c0876fa32a9f9edeafb4bd5478777f98",
+      "compiler_output_sha256": "2c24bbc449367aa1ffb74ff04a1598f52a36957e59f004375f8dc2cbb8fbc343"
+    },
+    "BGHPort.G13": {
+      "source_sha256": "c82ef91472bbbad9fc6554308d79c0f4dfbdfc02cc5e5eb7d744cb46540f2dc7",
+      "olean_sha256": "0195669e78c86edc2aaf1d94e708b98355e074ee48fe26ecd111b6efe2c13060",
+      "compiler_output_sha256": "c9a1b50130281ef623fa6e510c6b30c4b47ed50607bc693630bb8860fdff21e8"
+    },
+    "BGHPort.G14": {
+      "source_sha256": "f2c473a92cee9ad74e49a91436ed02efd8422209c7042648859d96dc370c221f",
+      "olean_sha256": "8ba3f23e10bec72c0d3da0f336b7f5a5caf2fcbbb53c1b2ff559c4e529bed398",
+      "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "BGHPort.G15": {
+      "source_sha256": "5478549caca5fb8ced1afe6e28ec27b64613eed984cccd478bb74e021ca72639",
+      "olean_sha256": "aa890d07249ce9ce90f9d787a2981f12bb2684eeef988f4213da2dd520114b2c",
+      "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "OptimalConvergenceRates.BasicNotions.BoxCones": {
+      "source_sha256": "4cd84704bde2705faa74259153ef0602e565ee0797a64f0de38945f63ac963cd",
+      "olean_sha256": "0b535ab9f18c4a8a04a7f801e7bb0ce83bb16571e84f255df3fbdaec39b931a5",
+      "compiler_output_sha256": "598fb7d23ec2d143d4dcf94aad2f065270bd7ac1342f747062ad1843f6799b53"
+    },
+    "BGHPort.G16": {
+      "source_sha256": "8f509eb117f8e6bdf8ec537a7c940e45959ea7683297a158cf02464613083a47",
+      "olean_sha256": "19a480e3cd39a91a664b34110abaeebda42dad14474597cca03ec6811e3b617b",
+      "compiler_output_sha256": "221e27db20dc22aaf37ef9e8ebf97ddf9a388442f8b6768b812f29d6342f6fb3"
+    },
+    "BGHPort.G12": {
+      "source_sha256": "2493368490a1621b1db1c0bf77b240c043851a7e711487b46581af5ebb3a7317",
+      "olean_sha256": "1dbaf81b74264bfe7638c6ebb413b7ef9b9d98aea8eddedd39f0e5b0b957cb74",
+      "compiler_output_sha256": "eb9afae2e047e887d19e058ca111ecca4e84bd552c9a183cc7ce9470769183f4"
+    },
+    "BGHPort.G16Extra": {
+      "source_sha256": "45b6f380697ddc2d49395769e80ff209454349a55c2367ce497eedefa6f48eee",
+      "olean_sha256": "4b01d2cad58783632475e32284a7071d0f4227b24e437f46c61de1df773a83bf",
+      "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "BGHPort.G17": {
+      "source_sha256": "c6c746852a6525cc9c0cb26584a16321030bad82b27dc0c35b8d6cf888fa10b9",
+      "olean_sha256": "33b835f4ed995d4a30aeaf49599b8fcd0ddc302167a8b1f2037c4dd895395713",
+      "compiler_output_sha256": "47ecef43c8ad41c4ed3ed7d947c99062e399e67b3e0d44e387ef1026f57bc0f1"
+    },
+    "BGHPort.G18": {
+      "source_sha256": "ddfec56d8b360cdf963fc6b7676721026c10c96d6382f3906610864716ac5758",
+      "olean_sha256": "beef32436f143b7c463e2e835b279b5c46bf26f36c523929fc2364bba5f33315",
+      "compiler_output_sha256": "add20ba68406da3a5fca64bba860a3f693814890341fe924e5120acf34f5ebc6"
+    },
+    "BGHPort.G19Early": {
+      "source_sha256": "0d8b72dfbd46c0eaddd81df1a3b780d6d5a9da1d99fbb07f0e7a2c948d1ee68c",
+      "olean_sha256": "7146a60ff127784282256c07151ca83e28d403a2657f8a04c3ed431c7eeb5ad8",
+      "compiler_output_sha256": "f36df3496bb48480697d9caca29d696b1126a7dbe99a50fb9febbb8a6bbd292a"
+    },
+    "BGHPort.G19": {
+      "source_sha256": "88303695c7aab72182ad020f33a630daf0640da39e53b6b3e5996cd3c76b2da0",
+      "olean_sha256": "c8503d1963470f0b47995d1a05aae026e6090c887c9071935dcf464f11b37a7d",
+      "compiler_output_sha256": "737d48f8631c75a767e150b5822d1670fb3e99257889e943f1bf86477c28133e"
+    },
+    "BGHPort.G20Main": {
+      "source_sha256": "312684cfa2a3a37345b98f06da8a721f1ca078488d8121aef6e4fa55765b7bf6",
+      "olean_sha256": "5bbae3c8e399d2f5b5757a4e09386f08ec256044ac98f824e03ad6e6f0883adc",
+      "compiler_output_sha256": "86204046166ff4296990de1f6d41a05704b35e3941c1cfa58cc61aad2a00a851"
+    },
+    "BGHPort.G20": {
+      "source_sha256": "b83b62eabe36b388f5217b32160a2809638c97184b5747b87ba2b65ac7a23820",
+      "olean_sha256": "bb058bcbe21239a48d53552ada75d7090fcd9952ab4d831d5a6770e8118b3230",
+      "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "BGHPort.G05": {
+      "source_sha256": "ba0a49af34e3385692104f77bd30830c67849c1e711a52be251746d5e88f29a7",
+      "olean_sha256": "a63de275b9ae84b07a1a63aa86a90c424f86a0747a4993e5fdf1b43f4894885b",
+      "compiler_output_sha256": "60276e58254d694a98b7cb0dd54e1a40b17f03beb96f3e992a292e9d8bb92061"
+    },
+    "BGHPort.G06": {
+      "source_sha256": "82921ea08bc16e81a6be8d21e464b7447c74b53f895f01d253bbe0ddc296fb8c",
+      "olean_sha256": "f2f63d43db82c07c8b30c3495bfd784c406f7e2579670196ed718e1d3e22f6c2",
+      "compiler_output_sha256": "9abdc718b243f945666990a6fe4fb95a6d49dfe854397506858cbfeaf54b6404"
+    },
+    "BGHPort.G07": {
+      "source_sha256": "ebfe8d8f5befcedcc4f0cc58544c8f996cb5fe29150d15b3ce18dec92c9c2de7",
+      "olean_sha256": "368f46259005bde554614432e3af74796513437feb6e7d749014b3b5f71fe01d",
+      "compiler_output_sha256": "fde6d8510a630a938706f3f184bc849b6e12a121640d76b2bb2cc254da4a9ff6"
+    },
+    "BGHPort.G08": {
+      "source_sha256": "c24579b1376cf22ea3ae2e14611f1c357fc6f40e422beb8a41128d3728e79c12",
+      "olean_sha256": "e37d83dadf413571f48df1ea5145bbb8785903d146d9106b132c87309a888ef3",
+      "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "BGHPort.G09": {
+      "source_sha256": "862bf269ed494911b3c56bb6cfea4a3cda9ce019358386960d10545236d32fec",
+      "olean_sha256": "f8c66d416ff78b463891768a4c83eb5561b09a06ef5643dce0d2a4821a9b78b1",
+      "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "BGHPort.G10": {
+      "source_sha256": "3ab2fedcfb466e52f542cbc0ae268906f43e18dd8a7e5915f84b86814bc49a0e",
+      "olean_sha256": "1350fea30da940c3c5bf88df8c44a33e93f3e056072fe4695c807490f9620e00",
+      "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "BGHPort.G13Radial": {
+      "source_sha256": "1a5f0183988747e7bc99ede88e12ea5dfa7b9bf6108fd7a9b341b4eb3d3f1baf",
+      "olean_sha256": "77aa0278885d115048501de9a67049e01da30183c2d35c5d8971853b1e67d127",
+      "compiler_output_sha256": "a02dba36d264f65b9a97a50ddebcbb3e66befbda0675121e1e831ca8c4c70f27"
+    },
+    "BGHPort.G20Early": {
+      "source_sha256": "5f3c3c18667af7de5bd8423edf03abe39a0582e15268a34f11beff89af7fcc73",
+      "olean_sha256": "9a2f474d958a9e87060dcc49850b1c88d6f1de416cae2ae125497a7a0a6e2b03",
+      "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "BGHPort.G21Early": {
+      "source_sha256": "275848865b0947ffc3d40516b7e4d91c5d3712040dc2d23ed14508796fdeb5ab",
+      "olean_sha256": "3696266ed417bbcbfba9bee20aa841660de991e481a6bee637f1e14556e9599f",
+      "compiler_output_sha256": "3a6128dc33910724119fd320326d2073f08962de60040fa5482c91999847cbde"
+    },
+    "BGHPort.G21": {
+      "source_sha256": "3917995ed6ff8f1434c2ed3a6f07a4f20293321c27522f402e20f3bd70ee40a5",
+      "olean_sha256": "ef726f87df2627f5d052b2d74831b1c111ee8c9116817f8f2a4771f0af6100cc",
+      "compiler_output_sha256": "40389cb46c0aa7b5541e11e9002e29e040d87519e17e221c94a60fbcf8abfda8"
+    },
+    "BGHPort.G22": {
+      "source_sha256": "280aafaf7f23b5b218d4eb75f025e55eb71e691e1e36ab1e7a3a18ddf80c4a67",
+      "olean_sha256": "0a04252a3e8eb71965b1bfc360e5b7f9d5e39a8f97e9eca37042ccf4fe7e2f8b",
+      "compiler_output_sha256": "edf28cf7e4ea7a745dc5ae654f48e1752c679533483a0266091ecea4493b37da"
+    },
+    "BGHPort.G23": {
+      "source_sha256": "aaa61d351bc8baa27c922cc0fd7ec4c3b9c5b50cac2625cd32a546ec822f3ebb",
+      "olean_sha256": "8b5772d6afcab25abb0c996d7f175a78b6d777b152b275b88d8557a4a375cb36",
+      "compiler_output_sha256": "f5a6a3103b5a67fe87e63760048a4f0cda4813b7e4161de8e186f8f0611a6058"
+    },
+    "BGHPort.G24Early": {
+      "source_sha256": "1e99cf4557f6d91bd3c6c9b6186c5e26d5f5310f80da3b0f9b24cd225839e909",
+      "olean_sha256": "317dfe2c8eff608c018d19f0042d72d3cc8b0c2c3c794dff12e43b72562c4da6",
+      "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "BGHPort.G24": {
+      "source_sha256": "e31e9243bb02472c8dd988bd742ecbc03d219820255f5f48d5f9bee110a9a990",
+      "olean_sha256": "afc6d349daf0a19e149fed7b2cfbeb367f3a36deb6f57d3e6bb982346df7689f",
+      "compiler_output_sha256": "25198719d2d2a59bc79cb5b4a88cbfb8509622eed0d63d4f474d5fbaba1dc293"
+    },
+    "BGHPort.G25Early": {
+      "source_sha256": "ada2236ca11136cfa73791142e432d378e5c5c38a839dfe2c93a43257a33871f",
+      "olean_sha256": "81300764a869ad848a6ea78419c82a41ade5cd9686897dddcf2d92a5d99d3494",
+      "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "BGHPort.G26Early": {
+      "source_sha256": "953ef496f077f569d539aaccde828f5a1df203689f5b09bdbd5417fc99d3d66c",
+      "olean_sha256": "a65ca67249067ea6cee2abf09f7d68064955d50711794e5c5cf3375ad42e6248",
+      "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "BGHPort.G26": {
+      "source_sha256": "9306a335b15fb610a4ea3d83304d4538868c308a19a45b26fe670c2a72cd469d",
+      "olean_sha256": "79370261e0e09d0f008e959e5745e7e14a000269407f679ec518258a08f31f0c",
+      "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "BGHPort.G27Early": {
+      "source_sha256": "3c302ba9b22545d683519b4e280a12a89175f3903b08e4e8c0dbae67139f4305",
+      "olean_sha256": "8fe959cdb5613d3aa93940a543389fa4fd45003869f2964ff778fbfb313024ef",
+      "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "BGHPort.G27": {
+      "source_sha256": "81cc1d9d18ca9aa4e043c0bc0a9729ee4d067542a00cb7304485034ef06898b4",
+      "olean_sha256": "01ec7b624bcd2c2ff481c537bd78d4c8ae27efcc7ee7823839d4d221b6a1f379",
+      "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "BGHPort.G28Early": {
+      "source_sha256": "8e4085eb934c5fd901abce1f119279cb81d06a5fc43f3bef3423510155dee418",
+      "olean_sha256": "0abd961c576bb1414197e57395ba1a4d8e423085c0ed41d0c153fb7d5ff0aeca",
+      "compiler_output_sha256": "c4380ad9388441a9317d1d987c11bfa5425b55f67363144da1a10952dd0722ec"
+    },
+    "BGHPort.G28": {
+      "source_sha256": "4b1f6247a594739958aa4a512a315abe0d01bca8c9f0bf3cbe5f8ee82a69235a",
+      "olean_sha256": "a81cda7cf7fdeba75130961f9660fdcfd6b793a4cc225dbf61f330eaac47f500",
+      "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "BGHPort.G25": {
+      "source_sha256": "b4c4abbc1ee58ae502abe9a99d42ecdc277ace02025b1042650e9cd3d2efb505",
+      "olean_sha256": "03d7654248dcab4e26abb84ed9bcaf5e81ebe259127480fdec08c9593353962b",
+      "compiler_output_sha256": "79fdd57a49f3232534b3a979f0cdb4a57f319d1a046426279a2de86f43aea26e"
+    },
+    "BGHPort.G29": {
+      "source_sha256": "bb46abbdc5198be9723f36a9ac85f6953b7abb1fed2749a749235c09ed5ff392",
+      "olean_sha256": "e9e14e5d9f19389d1ec3bc7412740b5e5710840827050bcbf2aacec2a98ecc9f",
+      "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarGeneralRate": {
+      "source_sha256": "e3c6453ce3a91aae8cc20efdf0154911b3a7231eff5d594c231725b7d8d536d4",
+      "olean_sha256": "cd1908146946e6ea5df72633c0b90d25332fcf9ba949ba12be0153ff2d62d9db",
+      "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "manifest_sha256": "03738de98126c6c7699c3c6655b0e109cff356f0d16673648b58c2ef789c554a",
+  "endpoint_axiom_report": "'OptimalConvergenceRates.QuarticConvergence.putinarExplicitRate_certificate' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+  "adapter_axiom_report": "'HD.cubeRate' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

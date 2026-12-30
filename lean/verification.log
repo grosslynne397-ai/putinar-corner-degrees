@@ -1,0 +1,268 @@
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o Base.olean Base.lean
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o Cutoff.olean Cutoff.lean
+'P13.Cutoff.F_deg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P13.Cutoff.F_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P13.Cutoff.tail_deg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P13.Cutoff.tail_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P13.Cutoff.tail_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o Extrapolate.olean Extrapolate.lean
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o HDBase.olean HDBase.lean
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o JetData.olean JetData.lean
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o CubeRateCore.olean CubeRateCore.lean
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o JetBounds.olean JetBounds.lean
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o HDCone.olean HDCone.lean
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o CubeBridgeRecipe.olean CubeBridgeRecipe.lean
+'HD.cubeRateOfQuartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o HDLocal.olean HDLocal.lean
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o HDTools.olean HDTools.lean
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o CubeSource.olean CubeSource.lean
+'HD.cubeRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o HDAffine.olean HDAffine.lean
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o CubeBridge.olean CubeBridge.lean
+'HD.Cube.term_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.Cube.comp_deg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.Cube.substCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.cubeSubst' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o HDArch.olean HDArch.lean
+'HD.bounded_of_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.bounded_iff_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o HDImage.olean HDImage.lean
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o HDPositive.olean HDPositive.lean
+'HD.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o HDRep.olean HDRep.lean
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o HDSimplex.olean HDSimplex.lean
+'HD.BoxMap.intoSimplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.simplexPull' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o Horn.olean Horn.lean
+'HD.horn_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.horn_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.horn_cop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.horn_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.horn_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o HDGrouped.olean HDGrouped.lean
+'HD.grouped_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o JetCost.olean JetCost.lean
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o Lift.olean Lift.lean
+'HD.degEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o Obstruction.olean Obstruction.lean
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o HDTransfer.olean HDTransfer.lean
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o JetRay.olean JetRay.lean
+'P13.Jet.Data.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o Rays.olean Rays.lean
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o HDGeneralTransfer.olean HDGeneralTransfer.lean
+'HD.mem_ideal_sq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.transferAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.idealTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.idealTransferRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o HDGap.olean HDGap.lean
+'HD.jetGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o HDUpper.olean HDUpper.lean
+'HD.upperPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o Sandwich.olean Sandwich.lean
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o HDObstruction.olean HDObstruction.lean
+'HD.jetMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.Obstruct.finiteWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.generalObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o HDOutside.olean HDOutside.lean
+'HD.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o Standard.olean Standard.lean
+'P13.standard_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o Upper.olean Upper.lean
+'P13.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o HDResult.olean HDResult.lean
+'HD.fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.fixed_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.sharp_of_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.SharpRate.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o Rates.olean Rates.lean
+'P13.upper_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o Grouped.olean Grouped.lean
+'P13.grouped_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o HDDichotomy.olean HDDichotomy.lean
+'HD.dichotomy_of_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o HDExample.olean HDExample.lean
+'HD.simplex_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.horn_no_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.horn_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o HDHigher.olean HDHigher.lean
+'HD.higher_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.higher_of_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.Chart.cubic_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.cubic_of_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o HDProducts.olean HDProducts.lean
+'HD.products_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o Main.olean Main.lean
+'P13.grouped_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P13.problem13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P13.standard_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P13.extrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P13.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P13.fence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P13.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P13.zero_not_representable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P13.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P13.upper_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P13.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P13.sharp_kappa' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o HDMain.olean HDMain.lean
+'OptimalConvergenceRates.QuarticConvergence.putinarExplicitRate_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HD.cubeRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.cornerDichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.generalObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.idealTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.idealTransferRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.grouped_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.bounded_iff_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.higherOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.relaxationWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.horn_no_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.hornRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.hornCubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o HDPolynomial.olean HDPolynomial.lean
+'HD.Simplex.squareIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.Simplex.throughTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.polynomial_of_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+
+$ lean -j1 -DElab.async=false -DautoImplicit=false -o HDApplications.olean HDApplications.lean
+'HD.productDichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HD.simplexPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0

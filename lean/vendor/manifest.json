@@ -1,0 +1,882 @@
+{
+  "repository": "https://github.com/Lucas-Slot/OptimalConvergenceRates",
+  "base_revision": "89a8db899091a7d86a63002823f0040a9bbe0746",
+  "comparison_revisions": [
+    "3b9fe977082e9c3c94ae1325cb4c1d9100f17b17",
+    "f1bdf2466c1816f1036275d10931b73e04b359bb"
+  ],
+  "licence": "Apache-2.0",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "target_module": "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarGeneralRate",
+  "target_declaration": "OptimalConvergenceRates.QuarticConvergence.putinarExplicitRate_certificate",
+  "lean_flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DmaxSynthPendingDepth=3",
+    "-Dlinter.unusedVariables=false"
+  ],
+  "modules": [
+    {
+      "name": "OptimalConvergenceRates.BasicNotions.Defs",
+      "source": "OptimalConvergenceRates/BasicNotions/Defs.lean",
+      "source_sha256": "acd179fac3fa3d75d6d5558c019b6f7a35e3126410dbfdb6f00a325f92eb549e",
+      "internal_dependencies": [],
+      "upstream_modules": [
+        "OptimalConvergenceRates.BasicNotions.Defs"
+      ],
+      "lines": 275
+    },
+    {
+      "name": "OptimalConvergenceRates.BasicNotions.SOSVector",
+      "source": "OptimalConvergenceRates/BasicNotions/SOSVector.lean",
+      "source_sha256": "8c9fa36aa94e561d7fe30e1f765b57e85266e61e87c83a494158f91ff8f3cdee",
+      "internal_dependencies": [
+        "OptimalConvergenceRates.BasicNotions.Defs"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.BasicNotions.SOSVector"
+      ],
+      "lines": 257
+    },
+    {
+      "name": "OptimalConvergenceRates.BasicNotions.SOS",
+      "source": "OptimalConvergenceRates/BasicNotions/SOS.lean",
+      "source_sha256": "2f8341f9d4818ee1c8997184525506c21681391c8c288289792e1d958354ed62",
+      "internal_dependencies": [
+        "OptimalConvergenceRates.BasicNotions.SOSVector"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.BasicNotions.SOS"
+      ],
+      "lines": 340
+    },
+    {
+      "name": "BGHPort.G04",
+      "source": "BGHPort/G04.lean",
+      "source_sha256": "ad84f5eaa20847e04d22867ef571cd865d38cdb4cb58dd658678e19d23c3c3cb",
+      "internal_dependencies": [
+        "OptimalConvergenceRates.BasicNotions.SOS",
+        "OptimalConvergenceRates.BasicNotions.Defs"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.BasicNotions.SphereSOS",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Defs",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Assembly",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.FiniteErrorAssembly",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.AtomSummation",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.OneDimensionalTaylor",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.JetBounds"
+      ],
+      "lines": 2430
+    },
+    {
+      "name": "BGHPort.G11",
+      "source": "BGHPort/G11.lean",
+      "source_sha256": "265a4a413f53c316ef68c75f67cdf4a4483fa4c48ca0fd498887a522b375de21",
+      "internal_dependencies": [
+        "BGHPort.G04",
+        "OptimalConvergenceRates.BasicNotions.Defs"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.Measure",
+        "OptimalConvergenceRates.Chebyshev.Chebyshev",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.Dirichlet",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.PolynomialRange",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.FiniteOperator",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.FiniteDegree",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.SphereIdeal",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.FiniteNormalization"
+      ],
+      "lines": 3085
+    },
+    {
+      "name": "BGHPort.G13",
+      "source": "BGHPort/G13.lean",
+      "source_sha256": "c82ef91472bbbad9fc6554308d79c0f4dfbdfc02cc5e5eb7d744cb46540f2dc7",
+      "internal_dependencies": [
+        "BGHPort.G11"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.Chebyshev.ChebyshevGrowth",
+        "OptimalConvergenceRates.MarkovInequality.ChebyshevExtrema"
+      ],
+      "lines": 1131
+    },
+    {
+      "name": "BGHPort.G14",
+      "source": "BGHPort/G14.lean",
+      "source_sha256": "f2c473a92cee9ad74e49a91436ed02efd8422209c7042648859d96dc370c221f",
+      "internal_dependencies": [
+        "BGHPort.G13"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.MarkovInequality.PolynomialDerivativeLemmas"
+      ],
+      "lines": 395
+    },
+    {
+      "name": "BGHPort.G15",
+      "source": "BGHPort/G15.lean",
+      "source_sha256": "5478549caca5fb8ced1afe6e28ec27b64613eed984cccd478bb74e021ca72639",
+      "internal_dependencies": [
+        "BGHPort.G14"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.MarkovInequality.MarkovFirstDerivativeProof"
+      ],
+      "lines": 3729
+    },
+    {
+      "name": "OptimalConvergenceRates.BasicNotions.BoxCones",
+      "source": "OptimalConvergenceRates/BasicNotions/BoxCones.lean",
+      "source_sha256": "4cd84704bde2705faa74259153ef0602e565ee0797a64f0de38945f63ac963cd",
+      "internal_dependencies": [
+        "OptimalConvergenceRates.BasicNotions.SOS"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.BasicNotions.BoxCones"
+      ],
+      "lines": 465
+    },
+    {
+      "name": "BGHPort.G16",
+      "source": "BGHPort/G16.lean",
+      "source_sha256": "8f509eb117f8e6bdf8ec537a7c940e45959ea7683297a158cf02464613083a47",
+      "internal_dependencies": [
+        "BGHPort.G15",
+        "BGHPort.G13",
+        "OptimalConvergenceRates.BasicNotions.SOS",
+        "BGHPort.G11",
+        "OptimalConvergenceRates.BasicNotions.BoxCones",
+        "BGHPort.G04"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.MarkovInequality.MarkovInequalityClassical",
+        "OptimalConvergenceRates.MarkovInequality.MarkovInequalityCorollaries"
+      ],
+      "lines": 1423
+    },
+    {
+      "name": "BGHPort.G12",
+      "source": "BGHPort/G12.lean",
+      "source_sha256": "2493368490a1621b1db1c0bf77b240c043851a7e711487b46581af5ebb3a7317",
+      "internal_dependencies": [
+        "BGHPort.G11"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.Quadrature",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.Localization"
+      ],
+      "lines": 1795
+    },
+    {
+      "name": "BGHPort.G16Extra",
+      "source": "BGHPort/G16Extra.lean",
+      "source_sha256": "45b6f380697ddc2d49395769e80ff209454349a55c2367ce497eedefa6f48eee",
+      "internal_dependencies": [
+        "OptimalConvergenceRates.BasicNotions.SOS",
+        "BGHPort.G11",
+        "OptimalConvergenceRates.BasicNotions.BoxCones",
+        "BGHPort.G04"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.ExamplePolynomials.Robinson",
+        "OptimalConvergenceRates.ScaledRobinson.Defs",
+        "OptimalConvergenceRates.Chebyshev.GaussChebyshevQuadrature",
+        "OptimalConvergenceRates.BasicNotions.Lasserre",
+        "OptimalConvergenceRates.BasicNotions.SumsOfSquares",
+        "OptimalConvergenceRates.MarkovLukacz.MarkovLukacz"
+      ],
+      "lines": 1837
+    },
+    {
+      "name": "BGHPort.G17",
+      "source": "BGHPort/G17.lean",
+      "source_sha256": "c6c746852a6525cc9c0cb26584a16321030bad82b27dc0c35b8d6cf888fa10b9",
+      "internal_dependencies": [
+        "BGHPort.G16Extra",
+        "BGHPort.G11"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.SlotLaurent2022.JacksonKernel",
+        "OptimalConvergenceRates.SlotLaurent2022.KernelOperator",
+        "OptimalConvergenceRates.SlotLaurent2022.Defs",
+        "OptimalConvergenceRates.SlotLaurent2022.MainProof",
+        "OptimalConvergenceRates.SlotLaurent2022.MainResults",
+        "OptimalConvergenceRates.BaldiSlot2024.ScaledSchmudgen"
+      ],
+      "lines": 3241
+    },
+    {
+      "name": "BGHPort.G18",
+      "source": "BGHPort/G18.lean",
+      "source_sha256": "ddfec56d8b360cdf963fc6b7676721026c10c96d6382f3906610864716ac5758",
+      "internal_dependencies": [
+        "BGHPort.G16Extra",
+        "BGHPort.G17"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.ScaledRobinson.HomogenizationCore"
+      ],
+      "lines": 1133
+    },
+    {
+      "name": "BGHPort.G19Early",
+      "source": "BGHPort/G19Early.lean",
+      "source_sha256": "0d8b72dfbd46c0eaddd81df1a3b780d6d5a9da1d99fbb07f0e7a2c948d1ee68c",
+      "internal_dependencies": [
+        "BGHPort.G11",
+        "BGHPort.G16",
+        "BGHPort.G12"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.Reflection",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.PolynomialMoments",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.Cancellation"
+      ],
+      "lines": 2292
+    },
+    {
+      "name": "BGHPort.G19",
+      "source": "BGHPort/G19.lean",
+      "source_sha256": "88303695c7aab72182ad020f33a630daf0640da39e53b6b3e5996cd3c76b2da0",
+      "internal_dependencies": [
+        "BGHPort.G11",
+        "BGHPort.G16",
+        "BGHPort.G12",
+        "BGHPort.G18",
+        "BGHPort.G19Early"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.TrigDerivative"
+      ],
+      "lines": 953
+    },
+    {
+      "name": "BGHPort.G20Main",
+      "source": "BGHPort/G20Main.lean",
+      "source_sha256": "312684cfa2a3a37345b98f06da8a721f1ca078488d8121aef6e4fa55765b7bf6",
+      "internal_dependencies": [
+        "BGHPort.G11",
+        "BGHPort.G04",
+        "BGHPort.G19Early",
+        "OptimalConvergenceRates.BasicNotions.SOS"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.Repair"
+      ],
+      "lines": 2439
+    },
+    {
+      "name": "BGHPort.G20",
+      "source": "BGHPort/G20.lean",
+      "source_sha256": "b83b62eabe36b388f5217b32160a2809638c97184b5747b87ba2b65ac7a23820",
+      "internal_dependencies": [
+        "BGHPort.G11",
+        "BGHPort.G04",
+        "BGHPort.G19",
+        "BGHPort.G20Main",
+        "OptimalConvergenceRates.BasicNotions.SOS"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.Repair"
+      ],
+      "lines": 219
+    },
+    {
+      "name": "BGHPort.G05",
+      "source": "BGHPort/G05.lean",
+      "source_sha256": "ba0a49af34e3385692104f77bd30830c67849c1e711a52be251746d5e88f29a7",
+      "internal_dependencies": [
+        "BGHPort.G04"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.ScaleCover"
+      ],
+      "lines": 3045
+    },
+    {
+      "name": "BGHPort.G06",
+      "source": "BGHPort/G06.lean",
+      "source_sha256": "82921ea08bc16e81a6be8d21e464b7447c74b53f895f01d253bbe0ddc296fb8c",
+      "internal_dependencies": [
+        "BGHPort.G05",
+        "BGHPort.G04"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.ParentPatch",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.UniformSplit",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.FineScaleCover",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.IntervalPartition",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.PositiveValuePatch",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.PositiveValueCutoff"
+      ],
+      "lines": 3047
+    },
+    {
+      "name": "BGHPort.G07",
+      "source": "BGHPort/G07.lean",
+      "source_sha256": "ebfe8d8f5befcedcc4f0cc58544c8f996cb5fe29150d15b3ce18dec92c9c2de7",
+      "internal_dependencies": [
+        "BGHPort.G06"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.Atoms",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.CurvatureDichotomy",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.CoordinateSplit"
+      ],
+      "lines": 3084
+    },
+    {
+      "name": "BGHPort.G08",
+      "source": "BGHPort/G08.lean",
+      "source_sha256": "c24579b1376cf22ea3ae2e14611f1c357fc6f40e422beb8a41128d3728e79c12",
+      "internal_dependencies": [
+        "BGHPort.G07",
+        "BGHPort.G06"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.CurvatureParentPatch",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.SplitAtomAssembly",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.ExplicitSplitRootJetBounds",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.ParametricIntegralJetBounds",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.RawSquareCoefficientJetBounds",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.ImplicitGraphJetBounds",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.ImplicitGraphJetRecurrence",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.ImplicitGraphCompositionBounds"
+      ],
+      "lines": 3240
+    },
+    {
+      "name": "BGHPort.G09",
+      "source": "BGHPort/G09.lean",
+      "source_sha256": "862bf269ed494911b3c56bb6cfea4a3cda9ce019358386960d10545236d32fec",
+      "internal_dependencies": [
+        "BGHPort.G08"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.ImplicitGraphBootstrap",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.ImplicitGraphFiveJet",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.SplitPathJetBounds"
+      ],
+      "lines": 638
+    },
+    {
+      "name": "BGHPort.G10",
+      "source": "BGHPort/G10.lean",
+      "source_sha256": "3ab2fedcfb466e52f542cbc0ae268906f43e18dd8a7e5915f84b86814bc49a0e",
+      "internal_dependencies": [
+        "BGHPort.G08",
+        "BGHPort.G05",
+        "BGHPort.G09",
+        "BGHPort.G07"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.BoundedUniformSplit",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.AtomInduction"
+      ],
+      "lines": 3206
+    },
+    {
+      "name": "BGHPort.G13Radial",
+      "source": "BGHPort/G13Radial.lean",
+      "source_sha256": "1a5f0183988747e7bc99ede88e12ea5dfa7b9bf6108fd7a9b341b4eb3d3f1baf",
+      "internal_dependencies": [
+        "BGHPort.G10",
+        "BGHPort.G12",
+        "BGHPort.G11"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.Radial"
+      ],
+      "lines": 2037
+    },
+    {
+      "name": "BGHPort.G20Early",
+      "source": "BGHPort/G20Early.lean",
+      "source_sha256": "5f3c3c18667af7de5bd8423edf03abe39a0582e15268a34f11beff89af7fcc73",
+      "internal_dependencies": [
+        "OptimalConvergenceRates.BasicNotions.SOS"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.BasicNotions.CoefficientNorm"
+      ],
+      "lines": 293
+    },
+    {
+      "name": "BGHPort.G21Early",
+      "source": "BGHPort/G21Early.lean",
+      "source_sha256": "275848865b0947ffc3d40516b7e4d91c5d3712040dc2d23ed14508796fdeb5ab",
+      "internal_dependencies": [
+        "BGHPort.G20Early",
+        "BGHPort.G12"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.BasicNotions.SoSConeClosed",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.ContinuousRootFilter"
+      ],
+      "lines": 963
+    },
+    {
+      "name": "BGHPort.G21",
+      "source": "BGHPort/G21.lean",
+      "source_sha256": "3917995ed6ff8f1434c2ed3a6f07a4f20293321c27522f402e20f3bd70ee40a5",
+      "internal_dependencies": [
+        "BGHPort.G13Radial",
+        "BGHPort.G20Main",
+        "BGHPort.G12",
+        "BGHPort.G13",
+        "BGHPort.G19Early",
+        "BGHPort.G21Early"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.FilterContinuousCancellation",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.FilterRotation",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.FilterRotationBounds",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.FilterRotationAction",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.FilterLinearGeometry",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.FilterRotationGeometry",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.FilterRotationJets",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.FilterSphereTaylor"
+      ],
+      "lines": 1949
+    },
+    {
+      "name": "BGHPort.G22",
+      "source": "BGHPort/G22.lean",
+      "source_sha256": "280aafaf7f23b5b218d4eb75f025e55eb71e691e1e36ab1e7a3a18ddf80c4a67",
+      "internal_dependencies": [
+        "BGHPort.G13Radial",
+        "BGHPort.G13",
+        "BGHPort.G21",
+        "BGHPort.G19Early",
+        "BGHPort.G20Main"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.FinitePacking"
+      ],
+      "lines": 1831
+    },
+    {
+      "name": "BGHPort.G23",
+      "source": "BGHPort/G23.lean",
+      "source_sha256": "aaa61d351bc8baa27c922cc0fd7ec4c3b9c5b50cac2625cd32a546ec822f3ebb",
+      "internal_dependencies": [
+        "BGHPort.G04",
+        "BGHPort.G22",
+        "BGHPort.G12",
+        "BGHPort.G20Main",
+        "BGHPort.G21"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.FiniteAtomFilter"
+      ],
+      "lines": 3467
+    },
+    {
+      "name": "BGHPort.G24Early",
+      "source": "BGHPort/G24Early.lean",
+      "source_sha256": "1e99cf4557f6d91bd3c6c9b6186c5e26d5f5310f80da3b0f9b24cd225839e909",
+      "internal_dependencies": [
+        "BGHPort.G04",
+        "BGHPort.G13",
+        "BGHPort.G14",
+        "BGHPort.G15",
+        "OptimalConvergenceRates.BasicNotions.SOS"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Hierarchy",
+        "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.SphereLift",
+        "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.SphereLiftGeometry",
+        "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.SphereLiftProperties",
+        "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.SphereLiftSection",
+        "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.ProductCircle",
+        "OptimalConvergenceRates.MarkovInequality.BernsteinInequality",
+        "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.CenteredBounds"
+      ],
+      "lines": 1240
+    },
+    {
+      "name": "BGHPort.G24",
+      "source": "BGHPort/G24.lean",
+      "source_sha256": "e31e9243bb02472c8dd988bd742ecbc03d219820255f5f48d5f9bee110a9a990",
+      "internal_dependencies": [
+        "BGHPort.G13Radial",
+        "BGHPort.G23",
+        "BGHPort.G04",
+        "BGHPort.G20",
+        "BGHPort.G13",
+        "BGHPort.G14",
+        "BGHPort.G15",
+        "OptimalConvergenceRates.BasicNotions.SOS",
+        "BGHPort.G19",
+        "BGHPort.G24Early"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.ControlledRoots",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.Approximation",
+        "OptimalConvergenceRates.QuarticConvergence.Sphere.QuarticRate",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.CircleRoots",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PositiveKernelContraction",
+        "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.LiftCertificate",
+        "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.LiftRegularity"
+      ],
+      "lines": 2046
+    },
+    {
+      "name": "BGHPort.G25Early",
+      "source": "BGHPort/G25Early.lean",
+      "source_sha256": "ada2236ca11136cfa73791142e432d378e5c5c38a839dfe2c93a43257a33871f",
+      "internal_dependencies": [
+        "OptimalConvergenceRates.BasicNotions.BoxCones",
+        "OptimalConvergenceRates.BasicNotions.SOSVector",
+        "BGHPort.G24Early",
+        "BGHPort.G16"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.ParityReduction",
+        "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.ParityComponents",
+        "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.SignOrthogonality",
+        "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.SignedCircle",
+        "OptimalConvergenceRates.LowerDegreeBoundsSchmudgen.Common.VectorPolynomialEstimates"
+      ],
+      "lines": 869
+    },
+    {
+      "name": "BGHPort.G26Early",
+      "source": "BGHPort/G26Early.lean",
+      "source_sha256": "953ef496f077f569d539aaccde828f5a1df203689f5b09bdbd5417fc99d3d66c",
+      "internal_dependencies": [
+        "OptimalConvergenceRates.BasicNotions.BoxCones",
+        "BGHPort.G16Extra"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.ConeWitnesses",
+        "OptimalConvergenceRates.ExamplePolynomials.BoxCorner",
+        "OptimalConvergenceRates.LowerDegreeBoundsPutinar.Defs",
+        "OptimalConvergenceRates.LowerDegreeBoundsPutinar.GloballyNonnegativeModule",
+        "OptimalConvergenceRates.MarkovLukacz.UnivariateSOS"
+      ],
+      "lines": 642
+    },
+    {
+      "name": "BGHPort.G26",
+      "source": "BGHPort/G26.lean",
+      "source_sha256": "9306a335b15fb610a4ea3d83304d4538868c308a19a45b26fe670c2a72cd469d",
+      "internal_dependencies": [
+        "BGHPort.G16Extra",
+        "BGHPort.G24",
+        "BGHPort.G25Early",
+        "BGHPort.G16",
+        "OptimalConvergenceRates.BasicNotions.BoxCones",
+        "BGHPort.G26Early"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.AngularVectorBounds",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.AngularShiftedBounds",
+        "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.SquareAverage",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarParityWitness"
+      ],
+      "lines": 2496
+    },
+    {
+      "name": "BGHPort.G27Early",
+      "source": "BGHPort/G27Early.lean",
+      "source_sha256": "3c302ba9b22545d683519b4e280a12a89175f3903b08e4e8c0dbae67139f4305",
+      "internal_dependencies": [
+        "OptimalConvergenceRates.BasicNotions.SOS",
+        "BGHPort.G26Early",
+        "BGHPort.G13",
+        "BGHPort.G16Extra",
+        "BGHPort.G17"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.LowerDegreeBoundsPutinar.MatchingUpperBound",
+        "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.OrderConventions",
+        "OptimalConvergenceRates.BaldiSlot2024.Defs",
+        "OptimalConvergenceRates.BasicNotions.GeneralCones"
+      ],
+      "lines": 1007
+    },
+    {
+      "name": "BGHPort.G27",
+      "source": "BGHPort/G27.lean",
+      "source_sha256": "81cc1d9d18ca9aa4e043c0bc0a9729ee4d067542a00cb7304485034ef06898b4",
+      "internal_dependencies": [
+        "BGHPort.G16Extra",
+        "BGHPort.G26Early",
+        "BGHPort.G13",
+        "BGHPort.G16",
+        "BGHPort.G24Early",
+        "BGHPort.G17",
+        "OptimalConvergenceRates.BasicNotions.SOS",
+        "BGHPort.G27Early"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.QuadraticModuleSubstitution",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarPair",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarSplit",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarLocalizedProducts",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarConversion",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarCorrectionBounds",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarCorrectionRate"
+      ],
+      "lines": 2101
+    },
+    {
+      "name": "BGHPort.G28Early",
+      "source": "BGHPort/G28Early.lean",
+      "source_sha256": "8e4085eb934c5fd901abce1f119279cb81d06a5fc43f3bef3423510155dee418",
+      "internal_dependencies": [
+        "BGHPort.G27Early",
+        "BGHPort.G13",
+        "BGHPort.G16Extra",
+        "BGHPort.G16",
+        "BGHPort.G17"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.BaldiSlot2024.DegreeShift",
+        "OptimalConvergenceRates.BaldiSlot2024.UpperBound",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarEnlargement"
+      ],
+      "lines": 3010
+    },
+    {
+      "name": "BGHPort.G28",
+      "source": "BGHPort/G28.lean",
+      "source_sha256": "4b1f6247a594739958aa4a512a315abe0d01bca8c9f0bf3cbe5f8ee82a69235a",
+      "internal_dependencies": [
+        "BGHPort.G16Extra",
+        "BGHPort.G27Early",
+        "BGHPort.G16",
+        "BGHPort.G13",
+        "BGHPort.G17",
+        "BGHPort.G24Early",
+        "BGHPort.G28Early"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarLiftBounds"
+      ],
+      "lines": 132
+    },
+    {
+      "name": "BGHPort.G25",
+      "source": "BGHPort/G25.lean",
+      "source_sha256": "b4c4abbc1ee58ae502abe9a99d42ecdc277ace02025b1042650e9cd3d2efb505",
+      "internal_dependencies": [
+        "BGHPort.G24",
+        "BGHPort.G21",
+        "BGHPort.G23",
+        "OptimalConvergenceRates.BasicNotions.BoxCones",
+        "OptimalConvergenceRates.BasicNotions.SOSVector",
+        "BGHPort.G16"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.FilteredRootHessian",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.FilterRotationEquivariance",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.CoordinateRotationFlow",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.FilteredRootHessianCommutation"
+      ],
+      "lines": 1410
+    },
+    {
+      "name": "BGHPort.G29",
+      "source": "BGHPort/G29.lean",
+      "source_sha256": "bb46abbdc5198be9723f36a9ac85f6953b7abb1fed2749a749235c09ed5ff392",
+      "internal_dependencies": [
+        "BGHPort.G20",
+        "BGHPort.G26",
+        "BGHPort.G11",
+        "BGHPort.G17",
+        "BGHPort.G27",
+        "BGHPort.G28",
+        "BGHPort.G24",
+        "BGHPort.G25"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarSphereRepair",
+        "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.SchmudgenDescent",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarScaledDescent",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarShiftedProducts",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarRepair",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarApproximationAssembly",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarApproximationFromWeighted",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarApproximationHomogeneity",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarCubeNormalization",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarArbitraryOrder",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarNormalizedRate",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarControlledAssembly",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarWeightedParityEstimate",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarWeightedParity",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarApproximationCertificateOrder",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarNormalizedCertificate",
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarConcreteEndpoint"
+      ],
+      "lines": 2663
+    },
+    {
+      "name": "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarGeneralRate",
+      "source": "OptimalConvergenceRates/QuarticConvergence/PutinarCube/PutinarGeneralRate.lean",
+      "source_sha256": "e3c6453ce3a91aae8cc20efdf0154911b3a7231eff5d594c231725b7d8d536d4",
+      "internal_dependencies": [
+        "BGHPort.G29"
+      ],
+      "upstream_modules": [
+        "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarGeneralRate"
+      ],
+      "lines": 70
+    }
+  ],
+  "base_upstream_file_hashes": {
+    "OptimalConvergenceRates.BaldiSlot2024.Defs": "7697ea5c76bc48eaabd16dfa88b983a36524b408aeaff99efc67da01666f3543",
+    "OptimalConvergenceRates.BaldiSlot2024.DegreeShift": "c1241f12b8b202f37f8d5a641594129ac3dd46600922a8911fe9d5133f01fb2e",
+    "OptimalConvergenceRates.BaldiSlot2024.ScaledSchmudgen": "1af715243ec9643cca669dd7b66c582363d280c57ae07535438b6d1413159634",
+    "OptimalConvergenceRates.BaldiSlot2024.UpperBound": "94de3742188b8bd01db8dd4e68a951d5cc6ae32865447ef388ae7e9a721a1848",
+    "OptimalConvergenceRates.BasicNotions.BoxCones": "531e6983036b658b6587c623c0b3d4cfe1430a3edcbb2dd718b87a5d422f6dd9",
+    "OptimalConvergenceRates.BasicNotions.CoefficientNorm": "82949644bfd15d4faf7190d20e8ada48d8f6f3f4eedf4194cb0041929119d4d7",
+    "OptimalConvergenceRates.BasicNotions.Defs": "32cad70544657c17a912bbc4e03799e89f523722ee805759bbbfa18765cc821e",
+    "OptimalConvergenceRates.BasicNotions.GeneralCones": "4d0db5c62860c8759685f03c09fc55b071f5a225fecc3b4e34f6b68f98bb74d1",
+    "OptimalConvergenceRates.BasicNotions.Lasserre": "cda1bd442a5dc8f4f07e0633bc427021b60ea8f6bd40ed185c8c5ca44e3bdbd4",
+    "OptimalConvergenceRates.BasicNotions.SOS": "44515eb4acadfe1a8aa410c51ca2ac2b2a9579267e031b56590ded1e5ea20722",
+    "OptimalConvergenceRates.BasicNotions.SOSVector": "f7d804c3f5e83194506d8698b507db8cd660547411a2187060053d8a34775880",
+    "OptimalConvergenceRates.BasicNotions.SoSConeClosed": "3fc651a900b4a096edcb32647a9aaeeddbe83ca9a057dcb89e3e18690285a0c1",
+    "OptimalConvergenceRates.BasicNotions.SphereSOS": "ea9170158e3860c1ee925e7b8808a48776ebc7945303188f6601b1f1bfe9318c",
+    "OptimalConvergenceRates.BasicNotions.SumsOfSquares": "b7e246f42382f833705269ecfffb2ef900d3b913c28b8aa45aa2aa0170748021",
+    "OptimalConvergenceRates.Chebyshev.Chebyshev": "38e072c06f6f424deba32b08703d53b3bb3eb7c32dcc9db52bfcf134079224f2",
+    "OptimalConvergenceRates.Chebyshev.ChebyshevGrowth": "5f1463e47f58ed7b41328dc0b28795d4eb637849ef3fb41d62261d068c219e49",
+    "OptimalConvergenceRates.Chebyshev.GaussChebyshevQuadrature": "3886b3cebfdacca8f017a183afea42dafc01599f5d646fb4020a1067a3e5c799",
+    "OptimalConvergenceRates.ExamplePolynomials.BoxCorner": "8aa20c431534dd9b437c8f4b129efde6b4f9c4c2b1caa12afcef5ec2f30d98ce",
+    "OptimalConvergenceRates.ExamplePolynomials.Robinson": "98a21689bbddfec81dae19ad668eb8160bd94cd9a54a4b9f6a39102620dd5823",
+    "OptimalConvergenceRates.LowerDegreeBoundsPutinar.Defs": "d3228ec2682e9f0f33e0511ac137b649543e5de30f4859aaeec6489460107dd2",
+    "OptimalConvergenceRates.LowerDegreeBoundsPutinar.GloballyNonnegativeModule": "62d7cfc14c3ed6a700d95b98d458c985558a96677919a08a5c0a5e10bcf9d307",
+    "OptimalConvergenceRates.LowerDegreeBoundsPutinar.MatchingUpperBound": "46e9f187d002251abf0b41ba9f1711f8a367f1b257f54cacc50f22df71812034",
+    "OptimalConvergenceRates.LowerDegreeBoundsSchmudgen.Common.VectorPolynomialEstimates": "eb326f6a221cdcba5533591fa89410076fb4d507786845e1b0c9f4d47f307bff",
+    "OptimalConvergenceRates.MarkovInequality.BernsteinInequality": "b3b82ad7e7cda42c08d92a872c309ed7e3a5f2ca64d1256a11cd104e659b9329",
+    "OptimalConvergenceRates.MarkovInequality.ChebyshevExtrema": "7a064ab5813eff23df8a834cff0875cdb9d07ad15a8c4655f2db00567b07f744",
+    "OptimalConvergenceRates.MarkovInequality.MarkovFirstDerivativeProof": "768db7f60823009ac6480c233d536db9216a7861c64434f0977aefabb248aec2",
+    "OptimalConvergenceRates.MarkovInequality.MarkovInequalityClassical": "4980d4477767a3e9af0d97df8f3607b21e4ca308900c2f6550d21708d8f68eac",
+    "OptimalConvergenceRates.MarkovInequality.MarkovInequalityCorollaries": "6109e3e9cda10461a5f6f8e509e41bc1f53647e3d778eb1552ce8d2c755a8466",
+    "OptimalConvergenceRates.MarkovInequality.PolynomialDerivativeLemmas": "10431639fdc11f2d4fc6c60a787b1e92f4a933e70ca55e301c2626af96bd0b45",
+    "OptimalConvergenceRates.MarkovLukacz.MarkovLukacz": "2295da07dbb6fdf1d78a23a36fdde6ade4eae89cac5aa649f15742b5372b797f",
+    "OptimalConvergenceRates.MarkovLukacz.UnivariateSOS": "6580162e8a3ef3650f7b9a8b59cbdca2282eaafdc8b6a1f2c7e358beb7fb37a1",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.AngularShiftedBounds": "dc0ea828cc64c56467e2bbd21ce9e6852cc40b7cff758af4f154eadff31ec0aa",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.AngularVectorBounds": "3a205cffdf6f401ff4af58465f8eac870b994e1d4d01f1aab1a60b80fe62f1cd",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.CircleRoots": "20f9b2dd4bf33f068311997f60edd4a6f4bca8cc503c39fc8f21b12dd950603b",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.ControlledRoots": "619d47b7bd7a5337e1e18c48d379fdd6120cee5ed2692a94e22051974e556a38",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.CoordinateRotationFlow": "964711ae5dce07e251aff44132f2e6f4abc2ea01a3832eecc5ae9769efc283b4",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.FilterRotationEquivariance": "738957c628bf5f375b300f1f0efc3cec2cadb0b6303c73552d6d163abcd39117",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.FilteredRootHessian": "b44c57c118bac50efa74457967e83f18cc41667a49f0568529504b5fb05ea441",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.FilteredRootHessianCommutation": "7bd0f7efb83aa04cb5ff4d718b6cd2e70560ee385ef0685cce91f843f0344c29",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PositiveKernelContraction": "297e59013d5b067685870dac80203be69c7dba70e7723137cd97862ff75f3918",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarApproximationAssembly": "33a4a692de2624337bae878abd3a0cdd9957c72dd81ffe6455928dc1cf0242c7",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarApproximationCertificateOrder": "4545da33a7838a90bab89817657b81dcb2cfcd48a8eaab4416626f5cf5689320",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarApproximationFromWeighted": "75c1ba5fffbb0bf195b4ad617a7338141049f23224f24b9ef91acdd2471e873a",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarApproximationHomogeneity": "27d38fcc86a1cc0ff8986a878b7a7dcad9d484f095d283eeeb166926375f3357",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarArbitraryOrder": "b638e325e47c6599b3c8bc5e8e7059348d9c712330ccc554628738393720d2a3",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarConcreteEndpoint": "89afdd4df9cfa90f93d7cad732b5aebc9a1610b97fc3346247dcded459826409",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarControlledAssembly": "93ff069b0f20e057b800150a651763b6f7f7159248827233450ca765f31607ce",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarConversion": "c9bfe6f165831fbf24a8f7dcbc57a7bb1a6f4655bf66423edcf311309ac7a257",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarCorrectionBounds": "f7d0d83f15b5ff5f62c6c96751a5dab3c379b55a4a3e11268a2031f69cd414cc",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarCorrectionRate": "87a6235e281a18565752b042b33e3ae6ef894b6baedde25d65a5796458be8f4d",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarCubeNormalization": "20211d9c56dca752c8a944d36705b5dbcdf77207eb41e15d11b59567b45a9aa2",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarEnlargement": "5e6462765ccd60b7669a3487463e02f6b1ad14ce9265012f9f1df087a455ae2f",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarGeneralRate": "5fe23a0023f5bd793b6686e3f1590b914c1b76328d7d2c53a0b451df2e87b91e",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarLiftBounds": "15361d30f176807cbff0b437d6adb07b76d54fc456cfbb7fdd404e7c9bd3d824",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarLocalizedProducts": "ea28349e02e3868cb41829c4c67c8c0a2a87383a54eb5c20b9c79790d80d0858",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarNormalizedCertificate": "db8ce78727701c8c570cda23bd1a210915e07befa340e578f71203cdb8d177f2",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarNormalizedRate": "96840781f0f32179c29f9bf9207d06d1c8501d9a068d811bbbcf7d66b0793329",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarPair": "d42c7d444c5b346e25df8b836eac55f6abba8488cdc2cedc012187378cd59d1a",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarParityWitness": "8ad4a952cbe5f85ef2d872e389f7cc6c51b4121568fc76ecda5382f4f7f7205a",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarRepair": "f070fc0c1f54d893e2ac36767934fe9a52a95fcb363398b99f54b4465f9a462e",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarScaledDescent": "e051aab669c3b5524ecd8d577c843f9be6db03be470330a26ff02f4f823a0911",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarShiftedProducts": "563bc292785dab8e1fcb2a509de827aedc27101043dd1caee31eaabacd601f01",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarSphereRepair": "e544241399b15ab63876ea4a252b61e4fbc24f40800fd276d4518c90b2ddf8d6",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarSplit": "96060d650f3532b57bc63e9404c5578d8ddcc9be4d4ec75d39fee6f152ce7c0a",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarWeightedParity": "15bda873e634ba6c395cd056a4049dc615c0f99230075a090c30261c48635b85",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarWeightedParityEstimate": "31f9a3d683aefd3da8113a80c93833b4649bfae66f589a0e1debb6ae3c5cf498",
+    "OptimalConvergenceRates.QuarticConvergence.PutinarCube.QuadraticModuleSubstitution": "f1c0452b1684bd4e4fee050385a3d3acff24d5eb0871236e0517ad85cdd145b7",
+    "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.CenteredBounds": "a88eee6f37a27c0fd1f01b36226b277b21f0443cfd542ca06ec600772161d8ff",
+    "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.ConeWitnesses": "6520da27b32c42d49047a0bbdb25be2173a95aa159b43f4e11557b7dd27a34f9",
+    "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.LiftCertificate": "facd03266b017ccc872fbe42acf4a168908095ce73a065e6335b0eda0c1d16d5",
+    "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.LiftRegularity": "63b3382af7610bdef282278c2f6cfa3977bc1734d6c4fd2e76110ea73501a611",
+    "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.OrderConventions": "ceca803be43cc9822317ae8f90f3606a1d0d9136b6f652ae95b09cee8726f512",
+    "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.ParityComponents": "9ffa7f7a82884478cdf381da1ef40ae6ef1587c69301cf3be022b6e517e18853",
+    "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.ParityReduction": "129f60839259b345f2c3b16304117f47cb7e688c2f5a918139e7ea760701fbd1",
+    "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.ProductCircle": "8039602814d50e54a6013dc746bd95da1c65aa8088ce014e294f7de97addaedf",
+    "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.SchmudgenDescent": "befa2f3c7cb3e2968954ed998668eb42970a1e3fdddb99267ccc5c94d7f1fb04",
+    "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.SignOrthogonality": "c757b6349b67e4c80f56bff56ead58b3ff527638c617cc83458f44072509b7b8",
+    "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.SignedCircle": "b3bcfd1c9f018b9634d3633b24425c3bffc803e7a675ba74676e0e42cdeccfe8",
+    "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.SphereLift": "2dcca12d6c3865d523661a42951b99dab95572f5b145ba47b9f85907bdb7035f",
+    "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.SphereLiftGeometry": "656bf4798005c05204172bfaeb2c9f84f547b1e376c2826517999bd8631ca58a",
+    "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.SphereLiftProperties": "1ed49c5c464cae22f4cae48d749de3687a50a485354ae2607415e760c3e6b337",
+    "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.SphereLiftSection": "a79511dde48e701d6539fe75fd793df31f4563a5376417a910a932e1bb74cc9e",
+    "OptimalConvergenceRates.QuarticConvergence.SchmudgenCube.SquareAverage": "7694ca1bdaeb1d7de8300857fd83bb422d296cc2df77814f2d3042f85c4807d0",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.AtomInduction": "869dbd2b414061d6c2015ca067e34257fc80137cf61db1a3ab1641a51c56a00c",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.AtomSummation": "0d98c84568e569861a3f3a2ce3ad83682d5c341dde1ef563dbbce055deaaaad5",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.Atoms": "2950280f072f01bbbedfee15770c40bbab530e11a18c9fb20f6d489b454ca11a",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.BoundedUniformSplit": "3a1651ec6abde6cb2b0d3cb9c56a35bad4a0c5d80f092e22d6906604ab35d71a",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.CoordinateSplit": "55848759f62aea357fbbd585e64b0d1f53a794955bed599056560a4733901423",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.CurvatureDichotomy": "c2f919b2fd8eccb35716bd86acf9052cb86f5dee3e666ae6450b08b103e545c2",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.CurvatureParentPatch": "07bc923829d9499f50f9c1db6fda6cfdeec2f7b5c24a0590b3ecd4b42d1b5104",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.ExplicitSplitRootJetBounds": "d9087eb9000dae98ae92349cca5e764adfcc093b2ae0e4582afcc4f86ad2a297",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.FilterContinuousCancellation": "3f5431ce9bafd14a81aab4c4fcbed6ab991ebc47604883bdb1934cfb5f4bb0b8",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.FilterLinearGeometry": "341c1fc4d0d6cb146d357320006808bd4a6d66dc674e5af5521700d8c2d29f9b",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.FilterRotation": "9f88995663cf8ba50630c09bae101a56cece31ece206fc1c6f24cfae4006d9a8",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.FilterRotationAction": "956627ff5809ed15774c1b6a2599ba600d5e9715ce8e2f9f74f2924959a0484d",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.FilterRotationBounds": "c6c91887b513a84c54686387d79e13f9956296dfed0386e48e8cbd187809e214",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.FilterRotationGeometry": "4e67b9300831ee5c7e0059b389decf95bba56af970591788c5ca9b37650cef74",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.FilterRotationJets": "751c42d01f783be7c73eaed0b7048d6880486d40fe49f7247c72b181fcca5b32",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.FilterSphereTaylor": "8aca1264d1aa8a51b98bee646719a78619021db4fba5a497c734f965934e6f28",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.FineScaleCover": "51cdf441955ca0fd60dc5b0bdce8175f1ccd2fb55ce0b243f81c9a066318dce7",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.FiniteAtomFilter": "faa47ef62b0cf52f05efc9853e434dee590c95718bf3cd64c19dd97fdd719d1f",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.FiniteErrorAssembly": "acfd3781381427525a0eb99b3affaf4068ddf48a3b4f13eb4973098758ee9c6f",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.FinitePacking": "2872ab97662d1eafc3764e20a21fef1815bd61db2948cabbb7f6219ea6070508",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.ImplicitGraphBootstrap": "bfe124574e4554b744cb8a2bdb4e0f737756b8b90bb9e31c8b2cc03ee1a69f06",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.ImplicitGraphCompositionBounds": "f4f00ad4c184c126351eb70a2d2ea3eb9bbdf4881c988446eb9dd5638f3993b1",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.ImplicitGraphFiveJet": "9f2b6c0cfb37fedcb72289f06bd9bd6ee443c4c1bd4f33a9ac599b3faabec921",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.ImplicitGraphJetBounds": "24f6ddf6cda4e849bd72eb0d7ffc88a561027cb62140c32a6e173deb6014e548",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.ImplicitGraphJetRecurrence": "0cfb77c2e6e3a8f69ecbb1db9d73097fd4f2646171478ad3ad554b77d0f85649",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.IntervalPartition": "0c0e4c2eb20dfdec0ee8df044d8939d4b73e0cd02bcd01f5cd9ff6cb27eac2e1",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.JetBounds": "4faaf100cab5cd70340a2ed14f603b63d0b39a3e085e1ee13f4db4c261573d39",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.OneDimensionalTaylor": "9fc54b3f49772ebad715dece1eedf88940e42db9cc76d62466241f835da9ca51",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.ParametricIntegralJetBounds": "493cab69ba2dfbc773ed28ab79fc90e870489b8e4eb6cc76211be690dc4c2250",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.ParentPatch": "d28ddbca15b44db7a87b5c969c5a794b230c26408e4d20b96da4ee2971022bf5",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.PositiveValueCutoff": "e1dd792d46f456f2d1c5114a1f445cb0304ea4c4455c0d5d39c13f2bab95912a",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.PositiveValuePatch": "f872f642e6effe127e768a6a3781a14ebfba4e5355e4a19ba85bb6467ebea17d",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.Radial": "543afcbb38b76af0e4ba9e0207fcb61465e1a37633ae0e1006bdaf3a04cc0b87",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.RawSquareCoefficientJetBounds": "06450a0b90c6548e6b90d7e895d8d97f642730e7023e381a157555cb5b877f84",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.ScaleCover": "5c5b6d8f8acd40d6a92c8dad9e38db6fb07b848cf063317bcbc00e312456cf46",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.SplitAtomAssembly": "625d04db9196548558d7b1dc42285f29f813dad922791245a134e73071f5cd0e",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.SplitPathJetBounds": "c869b05548d91250b3528b4a3d3efe862ea9a61298c2ce53d7562be1fe2602e5",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Analysis.UniformSplit": "e6c811fc8d54a3cad031ab37b23f798a58492405246053c4965dfbaeb77825e8",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Approximation": "7bdece23c5c0475b01ee24ea655dd830fa660dad43d9c2d2a08136fa627501f2",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Assembly": "505b87897eea4e94eae17841c01c0f9139bd9b8e39087c0420b26004806a6e22",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Defs": "64a87a090132bf399f7418bdb20f076d10a42158c66d540e342fbd1e4cb940d0",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.FiniteDegree": "a38fda187b7448ab044b2b1cbd5dfe1cee487a945f5f59a5a77f2422c275dc5c",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Hierarchy": "e3b9b934f842a68d6122ce7beee05bdd51c7e02f520eea39fd19d823d8f9f9b9",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.Cancellation": "e56432b59290de04b6c45843738b54c2d218a93bb33d61b3fdbc923aa61304e1",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.ContinuousRootFilter": "531eb36bbdbe5ede0d91af147927ecc834c17f0b7960fdf2b30a0178ed3766e2",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.Dirichlet": "432295219bc4f6e1a494ef85ea597fcb3424c233b0bdd936263e277bb45af574",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.FiniteNormalization": "1e00a8e7cc8ef7a78664f99935b48407f01a0eb8ed00b2571116ec421206355a",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.FiniteOperator": "b51ee3380eb09175a19d461b6a4fe63e5c6b70bf9819e430fdbbd9c63a5f5857",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.Localization": "7e1cb1da66474b1cd52a14c5c3e12acf0af401b0d62c729f91292a0048d565f7",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.Measure": "92ae2daaf55c923895e130aefc507f94134f0f9b8b4c799b6b0b62e8e433afa5",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.PolynomialMoments": "3694862672e8b82706d2a718e6853f68e14f2e2385c1647b84cef5250517631e",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.PolynomialRange": "09bdfd70ec0aed85fb62a32c30fd2aff3dd4ea7764ee9138070daae7520e6b4f",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.Quadrature": "49b1bb77d6dcbd627d0eecfed1dfccdc227a44065d47498bff539b9d36eb851d",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.Reflection": "9779daa8e93f73fd70cbca9a41ae76ef1d4dda75b613ceaf84bb3724ea4ae018",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.Repair": "cb010f408f2c128f9b4671b347d2be97437fe76f23b1e06a33916fab89c0690e",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.Kernel.TrigDerivative": "41777fe4fb685facbe6f1470faee996c567c2e28867630d76d4cf0f5e45191e1",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.QuarticRate": "e84eefa6df06817370cb7bb32cd215be5bc20bfad5cee9513ece2bb92e417978",
+    "OptimalConvergenceRates.QuarticConvergence.Sphere.SphereIdeal": "5da3c441e48da7eb5deab155349e4a4205fc5850f092af495129fce371377ba3",
+    "OptimalConvergenceRates.ScaledRobinson.Defs": "45fc3589df1a6eb2a16c6bc726d4e263e8bf2ee55a01541dcce780fc37a77ab2",
+    "OptimalConvergenceRates.ScaledRobinson.HomogenizationCore": "42d8e14e0da01d62143f41cd7692bce728884d0bce775b0c4afe3a7a52ac90a9",
+    "OptimalConvergenceRates.SlotLaurent2022.Defs": "96e2e6b5c09d2041582b7bdaec4e03cd5806c716730e585a8bad89a41e543aad",
+    "OptimalConvergenceRates.SlotLaurent2022.JacksonKernel": "c2ae8a7865027463f737f1eafc777661c9ea15f4c15d714d72f40e2d5fa7bfc7",
+    "OptimalConvergenceRates.SlotLaurent2022.KernelOperator": "b5c0d024fe1a8d2ea31d614ccfc0ede1c3390592636c8bb896366f8d228fd741",
+    "OptimalConvergenceRates.SlotLaurent2022.MainProof": "a201c9d8c1647416c892fdc50672a3c45a4a5a8a7d56389d52536f7709b45c9e",
+    "OptimalConvergenceRates.SlotLaurent2022.MainResults": "803eeeb3276dfdbc57d504ced5a0290af3bca5cbd23c5134f122c845346dddc7"
+  }
+}

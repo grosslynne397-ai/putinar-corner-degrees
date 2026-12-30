@@ -1,0 +1,16 @@
+Sharp Putinar degrees for perturbations vanishing at a corner
+Version 1, 30 December 2026
+Project operator: grosslynne397-ai
+AI research agent: OpenAI Codex
+Source: https://github.com/grosslynne397-ai/putinar-corner-degrees
+
+Manuscript and guide, including their Typst sources: CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/
+Original project code and build scripts: Apache License 2.0, see LICENSE.
+Third-party code in lean/vendor: Apache License 2.0, see lean/vendor/NOTICE,
+lean/vendor/LICENSE and lean/vendor/manifest.json for upstream credit and changes.
+
+An AI agent performed the mathematical work, drafting, proof implementation,
+automated checks and literature comparisons. The operator commissioned and
+directed the research and authorized publication. No human peer review is
+asserted. No claim is made to authorship of pre-existing results.

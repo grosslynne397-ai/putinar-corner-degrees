@@ -1,0 +1,39 @@
+Optimal degree bounds for sum-of-squares representations
+Upstream project: https://github.com/Lucas-Slot/OptimalConvergenceRates
+Paper: https://arxiv.org/abs/2610.24638
+Released by the upstream authors under Apache License, Version 2.0.
+Retain this notice and the accompanying LICENSE with redistribution.
+
+Authors of the research announcement (in paper order):
+Alexander Taveira Blomenhofer, Sander Gribling, Didier Henrion, Milan Korda,
+Poornendu Kumar, Victor Magron, Lucas Slot, Luis Felipe Vargas, Juan Vera.
+
+The present directory contains a modified dependency subset, not the original
+repository. It targets Lean 4.33.1. The source graph was selected from revision
+89a8db899091a7d86a63002823f0040a9bbe0746. Proof compatibility changes include
+those from revisions 3b9fe977082e9c3c94ae1325cb4c1d9100f17b17 and
+f1bdf2466c1816f1036275d10931b73e04b359bb. The cube endpoint source module
+was identical at the first and last of these revisions before regrouping.
+
+Modification notice, 30 December 2026:
+- Modules outside the proof dependency graph are omitted.
+- Most source modules are grouped or split to reduce repeated import costs.
+  Grouped files mark the original module names. The four BasicNotions files
+  keep their original paths. Defs.lean was adjusted for the sqrt import and
+  argument order of csInf_le_csSup. Text files may have normalized line endings.
+- Proof scripts and imports are backported to Mathlib 4.33.1. Examples include
+  multivariate coefficients, measure pushforwards, finite sums, implicit
+  arguments, transparency of conversions and derivative lemmas.
+- The homogenization support material retains the declarations needed for
+  reflection and degree estimates. Unrelated Robinson examples are omitted.
+- A duplicate pair-factor helper carries a distinct local name in the grouped
+  files. A local version of the axial reflection identity is proved directly.
+- The wrapper and verification tooling for the new application belong to the
+  present project. The cube estimate and its upstream proof are credited above.
+
+The declaration used is
+OptimalConvergenceRates.QuarticConvergence.putinarExplicitRate_certificate
+in OptimalConvergenceRates.QuarticConvergence.PutinarCube.PutinarGeneralRate.
+See manifest.json for source provenance and verify_external.py for a clean
+sequential replay. Upstream did not review or endorse this port.
+

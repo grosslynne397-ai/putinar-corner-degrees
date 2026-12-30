@@ -1,0 +1,11 @@
+**/.lake/
+**/__pycache__/
+*.olean
+*.olean.*
+*.ilean
+*.trace
+*.pyc
+lean/replay-*/
+lean/build-vendor/
+lean/vendor/build-vendor/
+lean/lake-manifest.json

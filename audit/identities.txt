@@ -1,0 +1,13 @@
+D= 1  T,P,W,U; square split; disk remainder; P13 cap  4  OK
+D= 2  T,P,W,U; square split; disk remainder; P13 cap  6  OK
+D= 4  T,P,W,U; square split; disk remainder; P13 cap 10  OK
+D= 8  T,P,W,U; square split; disk remainder; P13 cap 18  OK
+D=16  T,P,W,U; square split; disk remainder; P13 cap 34  OK
+D=32  T,P,W,U; square split; disk remainder; P13 cap 66  OK
+s= 1  cube; majorant; cutoff; complete transfer (times 4a)  OK
+s= 2  cube; majorant; cutoff; complete transfer (times 4a)  OK
+s= 3  cube; majorant; cutoff; complete transfer (times 4a)  OK
+s= 5  cube; majorant; cutoff; complete transfer (times 4a)  OK
+s= 9  cube; majorant; cutoff; complete transfer (times 4a)  OK
+One-sided xy+eps*x: normal derivative at y=-2*eps is -eps  OK
+All finite checks passed over Q.
