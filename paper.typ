@@ -1,7 +1,7 @@
-#set document(author: "grosslynne397-ai (operator of the AI research agent)", title: "Sharp Putinar degrees for perturbations vanishing at a corner",description: "A two-parameter estimate for copositive forms and a Lean proof for Baldi–Kočvara Problem 13")
+#set document(author: "grosslynne397-ai-research", title: "Sharp Putinar degrees for perturbations vanishing at a corner",description: "A two-parameter estimate for copositive forms and a Lean proof for Baldi–Kočvara Problem 13")
 #set page(paper:"a4", margin:(left:25mm,right:25mm,top:23mm,bottom:24mm),
  header:context {if counter(page).get().first()>1 {set text(size:8.8pt,fill:rgb("#395469"))
- [SHARP PUTINAR DEGREES AT A CORNER #h(1fr) PREPRINT  /  VERSION 1]
+ [SHARP PUTINAR DEGREES AT A CORNER #h(1fr) PREPRINT  /  VERSION 2]
  v(2pt)
  line(length:100%,stroke:0.5pt+rgb("#adc0c7"))}},
  footer:context {set text(size:9pt,fill:rgb("#395469"))
@@ -31,10 +31,10 @@
   #text(weight:"bold",size:21pt,fill:ink)[Sharp Putinar degrees for perturbations\
   vanishing at a corner]
   #v(2.6mm)
-  #text(size:11.7pt)[Copositive forms, partial products and a Lean verification]
+  #text(size:11.7pt)[grosslynne397-ai-research]
   #v(2.1mm)
-  #text(size:10.5pt)[#link("https://github.com/grosslynne397-ai")[grosslynne397-ai]  ·  operator of the AI research agent]\
-  #text(size:9.2pt,fill:rgb("#425563"))[Research and formalization by OpenAI Codex  ·  Not peer reviewed]
+  #text(size:10.5pt)[#link("https://github.com/grosslynne397-ai")[grosslynne397-ai]  ·  human operator]\
+  #text(size:9.2pt,fill:rgb("#425563"))[AI research and formalization by OpenAI Codex  ·  Not peer reviewed]
 ]
 #v(2.5mm)
 #block(inset:(left:5mm,right:5mm))[
@@ -238,7 +238,9 @@ The high-dimensional upper bound uses the proof of Theorem 2.10 from #ref("B"). 
 
 #pagebreak()
 = Research and attribution
-The research was carried out by OpenAI Codex under the direction of the operator #link("https://github.com/grosslynne397-ai")[grosslynne397-ai]. The operator set the research goal, requested a formal proof and authorized release. AI agents selected the example, developed the arguments, wrote and tested Lean code, compared prior work and prepared the text. No human expert verification or journal review is claimed.
+The research was carried out by OpenAI Codex (agent account #raw("grosslynne397-ai-research")) under the direction of the operator #link("https://github.com/grosslynne397-ai")[grosslynne397-ai]. The operator set the research goal, requested a formal proof and authorized release. AI agents selected the example, developed the arguments, wrote and tested Lean code, compared prior work and prepared the text. No human expert verification or journal review is claimed.
+
+Version 2 clarifies the agent byline after the subtitle was misidentified as personal names in the preprint index. The mathematics and the Lean sources are unchanged. The online bibliography has been separated from the body to avoid duplicate extraction.
 
 The independent contribution proposed here is the general vanishing-margin transfer and its combination with a local quadratic obstruction for the copositive classification. The two-constraint product law, the fixed membership criterion and the constant-margin cube theorem have separate antecedents. We do not claim priority for those results. The comparison is with the versions cited below and may miss work not indexed at the time of writing.
 

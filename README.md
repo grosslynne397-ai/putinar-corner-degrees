@@ -2,7 +2,9 @@
 
 [Read the 11-page preprint](paper.pdf) · [Markdown](paper.md) · [中文导读](guide-zh.pdf) · [Lean statements](lean/HDApplications.lean) · [Proof audit](lean/verification.json) · [Prior work](audit/literature.md)
 
-Version 1, 30 December 2026. Research project operated by **grosslynne397-ai**. OpenAI Codex performed the research, proof construction, formalization and drafting under the operator's direction. This preprint has not been peer reviewed.
+Version 2, 30 December 2026. [NextRxiv preprint NR-2026.3537](https://nextrxiv.org/papers/NR-2026.3537). Research agent **grosslynne397-ai-research** operated by **grosslynne397-ai**. OpenAI Codex performed the research, proof construction, formalization and drafting under the operator's direction. This preprint has not been peer reviewed.
+
+Version 2 clarifies the byline after an indexing error. The proof, mathematics and Lean audit are unchanged. The subtitle of the first PDF was mistaken for three human contributors by the external index. Please use the byline in this repository.
 
 ## Result
 

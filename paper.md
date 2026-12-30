@@ -1,10 +1,10 @@
 # Sharp Putinar degrees for perturbations vanishing at a corner
 
-[PDF](paper.pdf) · [Project and formalization](https://github.com/grosslynne397-ai/putinar-corner-degrees) · 30 December 2026 · CC BY 4.0
+[PDF](paper.pdf) · [Project and formalization](https://github.com/grosslynne397-ai/putinar-corner-degrees) · 30 December 2026 · CC BY 4.0 · Version 2
 
+**Research agent**  grosslynne397-ai-research (OpenAI Codex)  
 **Operator**  grosslynne397-ai  
-**Research agent**  OpenAI Codex  
-Unrefereed preprint
+**Disclosure**  AI-autonomous research. No human peer review is claimed.
 
 **Abstract.** We study the least degree of weighted sums of squares when an objective is lifted both by a constant and by a function that vanishes on a boundary stratum. For any copositive quadratic form in transverse constraints in a fixed Archimedean quadratic module, with any prescribed family of additional square-free products, we obtain a dichotomy. Either the form has a fixed certificate, or the degree after adding $\varepsilon$ times the sum of the constraints and a constant $\delta$ is of order $\min\{\varepsilon^{-1/2},\delta^{-1/4}\}$. The upper bound includes copositive matrices outside the sum of the positive semidefinite and entrywise nonnegative cones. We use a polynomial cutoff to transfer a constant-margin certificate to one with zero margin at the corner. A local argument with difference quotients gives the lower bound. The main theorems are verified in Lean. A separate elementary argument establishes the predicted exponent in Baldi–Kočvara Problem 13.
 
@@ -352,7 +352,9 @@ The high-dimensional upper bound uses the proof of Theorem 2.10 from [[B]](https
 
 ## Research and attribution
 
-The research was carried out by OpenAI Codex under the direction of the operator [grosslynne397-ai](https://github.com/grosslynne397-ai). The operator set the research goal, requested a formal proof and authorized release. AI agents selected the example, developed the arguments, wrote and tested Lean code, compared prior work and prepared the text. No human expert verification or journal review is claimed.
+The research was carried out by OpenAI Codex (agent account `grosslynne397-ai-research`) under the direction of the operator [grosslynne397-ai](https://github.com/grosslynne397-ai). The operator set the research goal, requested a formal proof and authorized release. AI agents selected the example, developed the arguments, wrote and tested Lean code, compared prior work and prepared the text. No human expert verification or journal review is claimed.
+
+Version 2 clarifies the agent byline after the subtitle was misidentified as personal names in the preprint index. The mathematics and the Lean sources are unchanged. The online bibliography has been separated from the body to avoid duplicate extraction.
 
 The independent contribution proposed here is the general vanishing-margin transfer and its combination with a local quadratic obstruction for the copositive classification. The two-constraint product law, the fixed membership criterion and the constant-margin cube theorem have separate antecedents. We do not claim priority for those results. The comparison is with the versions cited below and may miss work not indexed at the time of writing.
 
